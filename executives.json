@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Alejandro Basterrica",
+    "email": "alejandro.basterrica@gmail.com",
+    "password": "1234",
+    "totp_secret": "UW7J73HDFWCKILJSROBA72LLBW7PWYFA"
+  },
+  {
+    "name": "Alejandro Basterrica2",
+    "email": "2alejandro.basterrica@gmail.com",
+    "password": "1234",
+    "totp_secret": "LCBQ4CHBECTW3NSL3TASZSLWOFVOELQQ"
+  },
+  {
+    "name": "Alejandro Basterrica3",
+    "email": "3alejandro.basterrica@gmail.com",
+    "password": "1234",
+    "totp_secret": "A6W643TL7W4QSTMTEDU6645ZQ2TYVE3B"
+  }
+]

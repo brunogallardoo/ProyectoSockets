@@ -1,0 +1,1580 @@
+[
+  {
+    "timestamp": "2026-04-19 20:26:37",
+    "user": "Bruno Gallardo",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-04-19 20:27:06",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-04-19 20:27:26",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Compra: Agua x2"
+  },
+  {
+    "timestamp": "2026-04-19 20:27:32",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Solicita ejecutivo"
+  },
+  {
+    "timestamp": "2026-04-19 20:27:51",
+    "user": "Bruno Gallardo",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-04-19 20:28:08",
+    "user": "Bruno Gallardo",
+    "role": "executive",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-04-19 20:28:19",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-04-19 20:42:52",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-04-19 20:42:57",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Solicita ejecutivo"
+  },
+  {
+    "timestamp": "2026-04-19 20:43:33",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-04-19 20:43:40",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-04-19 20:43:46",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :details"
+  },
+  {
+    "timestamp": "2026-04-19 20:43:52",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :connect"
+  },
+  {
+    "timestamp": "2026-04-19 20:44:11",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :history"
+  },
+  {
+    "timestamp": "2026-04-19 20:44:45",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :disconnect"
+  },
+  {
+    "timestamp": "2026-04-19 20:44:56",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Cambio de contraseña"
+  },
+  {
+    "timestamp": "2026-04-19 20:44:58",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-04-19 20:45:04",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-04-23 16:10:34",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-04-23 16:10:47",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-04-28 11:17:34",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-04-28 11:18:24",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-04-28 11:18:33",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-04-28 11:18:47",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Solicita ejecutivo"
+  },
+  {
+    "timestamp": "2026-04-28 11:18:55",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-04-28 11:19:04",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :connect"
+  },
+  {
+    "timestamp": "2026-04-28 11:19:33",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :disconnect"
+  },
+  {
+    "timestamp": "2026-04-28 20:16:04",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-04-28 20:16:53",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-04-28 20:16:58",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-04-28 20:17:09",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Solicita ejecutivo"
+  },
+  {
+    "timestamp": "2026-04-28 20:17:19",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-04-28 20:17:28",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :connect"
+  },
+  {
+    "timestamp": "2026-04-28 20:18:33",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :disconnect"
+  },
+  {
+    "timestamp": "2026-04-28 20:20:35",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-04-28 20:27:30",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-04-28 20:28:04",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-04-28 20:28:08",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-04-28 20:28:16",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Solicita ejecutivo"
+  },
+  {
+    "timestamp": "2026-04-28 20:28:27",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-04-28 20:28:33",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :connect"
+  },
+  {
+    "timestamp": "2026-04-28 20:29:05",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :disconnect"
+  },
+  {
+    "timestamp": "2026-04-28 20:29:14",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-04-28 20:29:19",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-05-02 14:42:23",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-02 14:42:25",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-02 14:42:26",
+    "user": "Bruno Gallardo3",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-02 14:42:28",
+    "user": "Bruno Gallardo4",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-02 14:42:30",
+    "user": "Bruno Gallardo5",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-02 14:42:31",
+    "user": "Bruno Gallardo6",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-02 14:43:05",
+    "user": "Bruno Gallardo7",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-02 14:44:04",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-02 14:44:09",
+    "user": "Alejandro Basterrica2",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-02 14:44:14",
+    "user": "Alejandro Basterrica3",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-02 14:44:24",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-05-02 14:44:37",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Solicita ejecutivo"
+  },
+  {
+    "timestamp": "2026-05-02 14:44:44",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Solicita ejecutivo"
+  },
+  {
+    "timestamp": "2026-05-02 14:44:52",
+    "user": "Alejandro Basterrica2",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-05-02 14:44:57",
+    "user": "Alejandro Basterrica2",
+    "role": "executive",
+    "action": "Comando :connect"
+  },
+  {
+    "timestamp": "2026-05-02 14:45:01",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-05-02 14:45:07",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :connect"
+  },
+  {
+    "timestamp": "2026-05-02 14:45:43",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :disconnect"
+  },
+  {
+    "timestamp": "2026-05-02 14:45:57",
+    "user": "Alejandro Basterrica3",
+    "role": "executive",
+    "action": "Comando :catalogue"
+  },
+  {
+    "timestamp": "2026-05-02 14:46:26",
+    "user": "Alejandro Basterrica3",
+    "role": "executive",
+    "action": "Comando :publish Manzana 3 2"
+  },
+  {
+    "timestamp": "2026-05-02 14:46:38",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-02 14:46:50",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-02 14:46:57",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Compra: Manzana x1"
+  },
+  {
+    "timestamp": "2026-05-02 14:47:03",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-02 14:47:05",
+    "user": "Bruno Gallardo3",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-02 14:47:19",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Compra: Manzana x1"
+  },
+  {
+    "timestamp": "2026-05-02 14:47:38",
+    "user": "Alejandro Basterrica3",
+    "role": "executive",
+    "action": "Comando :catalogue"
+  },
+  {
+    "timestamp": "2026-05-02 14:47:56",
+    "user": "Bruno Gallardo6",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-05-02 14:47:58",
+    "user": "Bruno Gallardo7",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-05-02 14:48:00",
+    "user": "Bruno Gallardo5",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-05-02 14:48:09",
+    "user": "Bruno Gallardo4",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-05-02 14:48:10",
+    "user": "Bruno Gallardo3",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-05-02 14:48:12",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-05-02 14:48:14",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-05-02 14:48:23",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-05-03 19:11:39",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-03 19:14:06",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-03 19:14:19",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Solicita ejecutivo"
+  },
+  {
+    "timestamp": "2026-05-03 19:14:46",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :connect"
+  },
+  {
+    "timestamp": "2026-05-03 19:15:11",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :buy Manzana 30"
+  },
+  {
+    "timestamp": "2026-05-03 19:15:26",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Confirmar envío"
+  },
+  {
+    "timestamp": "2026-05-03 19:15:32",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Solicitar devolución"
+  },
+  {
+    "timestamp": "2026-05-03 19:15:40",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-05-03 19:15:55",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :operations"
+  },
+  {
+    "timestamp": "2026-05-05 22:04:25",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-05 22:05:07",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-05 22:05:34",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-05 22:05:43",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-05 22:05:46",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-05 22:06:02",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Compra: Manzana x1"
+  },
+  {
+    "timestamp": "2026-05-05 22:10:46",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :details"
+  },
+  {
+    "timestamp": "2026-05-05 22:10:55",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :history"
+  },
+  {
+    "timestamp": "2026-05-05 22:11:02",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Solicita ejecutivo"
+  },
+  {
+    "timestamp": "2026-05-05 22:11:08",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-05-05 22:11:14",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :details"
+  },
+  {
+    "timestamp": "2026-05-05 22:11:24",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :connect"
+  },
+  {
+    "timestamp": "2026-05-05 22:11:42",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :history"
+  },
+  {
+    "timestamp": "2026-05-05 22:11:54",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :operations"
+  },
+  {
+    "timestamp": "2026-05-05 22:12:02",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :buy"
+  },
+  {
+    "timestamp": "2026-05-05 22:12:23",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Confirmar envío"
+  },
+  {
+    "timestamp": "2026-05-05 22:12:28",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Confirmar envío"
+  },
+  {
+    "timestamp": "2026-05-05 23:15:43",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-05 23:16:11",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-05 23:16:14",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-05 23:16:54",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Cambio de contraseña"
+  },
+  {
+    "timestamp": "2026-05-05 23:16:59",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Consulta historial"
+  },
+  {
+    "timestamp": "2026-05-05 23:17:01",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-05 23:17:05",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-05-05 23:22:14",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-05 23:22:18",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-05 23:22:35",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:26:56",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:27:06",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:27:14",
+    "user": "Bruno Gallardo3",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:27:27",
+    "user": "Bruno Gallardo4",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:27:40",
+    "user": "Bruno Gallardo5",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:27:49",
+    "user": "Bruno Gallardo6",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:27:59",
+    "user": "Bruno Gallardo7",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:28:58",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:29:04",
+    "user": "Alejandro Basterrica2",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:29:10",
+    "user": "Alejandro Basterrica3",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:29:21",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-05-06 00:29:30",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :details"
+  },
+  {
+    "timestamp": "2026-05-06 00:29:45",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-06 00:29:55",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-06 00:30:10",
+    "user": "Bruno Gallardo3",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-06 00:30:26",
+    "user": "Bruno Gallardo3",
+    "role": "client",
+    "action": "Compra: Ditto x1"
+  },
+  {
+    "timestamp": "2026-05-06 00:30:35",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Solicita ejecutivo"
+  },
+  {
+    "timestamp": "2026-05-06 00:30:37",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Solicita ejecutivo"
+  },
+  {
+    "timestamp": "2026-05-06 00:30:39",
+    "user": "Bruno Gallardo3",
+    "role": "client",
+    "action": "Solicita ejecutivo"
+  },
+  {
+    "timestamp": "2026-05-06 00:30:48",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-05-06 00:31:07",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :connect"
+  },
+  {
+    "timestamp": "2026-05-06 00:31:10",
+    "user": "Alejandro Basterrica2",
+    "role": "executive",
+    "action": "Comando :connect"
+  },
+  {
+    "timestamp": "2026-05-06 00:31:12",
+    "user": "Alejandro Basterrica3",
+    "role": "executive",
+    "action": "Comando :connect"
+  },
+  {
+    "timestamp": "2026-05-06 00:32:39",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :buy Charizard 50"
+  },
+  {
+    "timestamp": "2026-05-06 00:33:01",
+    "user": "Alejandro Basterrica2",
+    "role": "executive",
+    "action": "Comando :buy Pikachu 20"
+  },
+  {
+    "timestamp": "2026-05-06 00:33:09",
+    "user": "Alejandro Basterrica3",
+    "role": "executive",
+    "action": "Comando :buy lugia 100"
+  },
+  {
+    "timestamp": "2026-05-06 00:33:39",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :publish Mewtwo 60 3"
+  },
+  {
+    "timestamp": "2026-05-06 00:33:53",
+    "user": "Alejandro Basterrica2",
+    "role": "executive",
+    "action": "Comando :publish Dragonite 80 5"
+  },
+  {
+    "timestamp": "2026-05-06 00:33:59",
+    "user": "Bruno Gallardo4",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-06 00:34:33",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Consulta historial"
+  },
+  {
+    "timestamp": "2026-05-06 00:34:39",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Consulta historial"
+  },
+  {
+    "timestamp": "2026-05-06 00:34:46",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Confirmar envío"
+  },
+  {
+    "timestamp": "2026-05-06 00:34:54",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Consulta historial"
+  },
+  {
+    "timestamp": "2026-05-06 00:35:08",
+    "user": "Alejandro Basterrica3",
+    "role": "executive",
+    "action": "Comando :disconnect"
+  },
+  {
+    "timestamp": "2026-05-06 00:35:29",
+    "user": "Bruno Gallardo5",
+    "role": "client",
+    "action": "Solicita ejecutivo"
+  },
+  {
+    "timestamp": "2026-05-06 00:35:30",
+    "user": "Bruno Gallardo6",
+    "role": "client",
+    "action": "Solicita ejecutivo"
+  },
+  {
+    "timestamp": "2026-05-06 00:35:52",
+    "user": "Alejandro Basterrica3",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-05-06 00:39:42",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:41:10",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:41:29",
+    "user": "Bruno Gallardo3",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:41:38",
+    "user": "Bruno Gallardo4",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:41:47",
+    "user": "Bruno Gallardo5",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:42:28",
+    "user": "Bruno Gallardo6",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:42:41",
+    "user": "Bruno Gallardo7",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:44:35",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:44:59",
+    "user": "Alejandro Basterrica2",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:45:22",
+    "user": "Alejandro Basterrica3",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:45:54",
+    "user": "Bruno Gallardo7",
+    "role": "client",
+    "action": "Solicita ejecutivo"
+  },
+  {
+    "timestamp": "2026-05-06 00:46:01",
+    "user": "Alejandro Basterrica3",
+    "role": "executive",
+    "action": "Comando :connect"
+  },
+  {
+    "timestamp": "2026-05-06 00:46:07",
+    "user": "Alejandro Basterrica3",
+    "role": "executive",
+    "action": "Comando :disconnect"
+  },
+  {
+    "timestamp": "2026-05-06 00:46:10",
+    "user": "Alejandro Basterrica3",
+    "role": "executive",
+    "action": "Comando :connect"
+  },
+  {
+    "timestamp": "2026-05-06 00:46:33",
+    "user": "Bruno Gallardo7",
+    "role": "client",
+    "action": "Solicita ejecutivo"
+  },
+  {
+    "timestamp": "2026-05-06 00:46:38",
+    "user": "Alejandro Basterrica3",
+    "role": "executive",
+    "action": "Comando :connect"
+  },
+  {
+    "timestamp": "2026-05-06 00:50:34",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:50:43",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:50:53",
+    "user": "Bruno Gallardo3",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:51:04",
+    "user": "Bruno Gallardo4",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:51:16",
+    "user": "Bruno Gallardo5",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:51:24",
+    "user": "Bruno Gallardo6",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:51:41",
+    "user": "Bruno Gallardo7",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:52:35",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:52:39",
+    "user": "Alejandro Basterrica2",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:52:44",
+    "user": "Alejandro Basterrica3",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:53:52",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-06 00:54:00",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Consulta historial"
+  },
+  {
+    "timestamp": "2026-05-06 00:54:03",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-06 00:54:11",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Compra: Machamp x2"
+  },
+  {
+    "timestamp": "2026-05-06 00:54:13",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-06 00:54:20",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Consulta historial"
+  },
+  {
+    "timestamp": "2026-05-06 00:54:27",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Confirmar envío"
+  },
+  {
+    "timestamp": "2026-05-06 00:54:30",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Confirmar envío"
+  },
+  {
+    "timestamp": "2026-05-06 00:54:35",
+    "user": "Bruno Gallardo3",
+    "role": "client",
+    "action": "Solicita ejecutivo"
+  },
+  {
+    "timestamp": "2026-05-06 00:54:38",
+    "user": "Bruno Gallardo4",
+    "role": "client",
+    "action": "Solicita ejecutivo"
+  },
+  {
+    "timestamp": "2026-05-06 00:54:46",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-05-06 00:54:52",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :details"
+  },
+  {
+    "timestamp": "2026-05-06 00:54:59",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :history"
+  },
+  {
+    "timestamp": "2026-05-06 00:55:06",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :catalogue"
+  },
+  {
+    "timestamp": "2026-05-06 00:55:28",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :publish Pikachu 4 2"
+  },
+  {
+    "timestamp": "2026-05-06 00:55:31",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :catalogue"
+  },
+  {
+    "timestamp": "2026-05-06 00:55:40",
+    "user": "Alejandro Basterrica2",
+    "role": "executive",
+    "action": "Comando :connect"
+  },
+  {
+    "timestamp": "2026-05-06 00:55:43",
+    "user": "Alejandro Basterrica3",
+    "role": "executive",
+    "action": "Comando :connect"
+  },
+  {
+    "timestamp": "2026-05-06 00:56:44",
+    "user": "Alejandro Basterrica2",
+    "role": "executive",
+    "action": "Comando :buy Machamp 10"
+  },
+  {
+    "timestamp": "2026-05-06 00:56:56",
+    "user": "Alejandro Basterrica2",
+    "role": "executive",
+    "action": "Comando :catalogue"
+  },
+  {
+    "timestamp": "2026-05-06 00:57:10",
+    "user": "Alejandro Basterrica3",
+    "role": "executive",
+    "action": "Comando :history"
+  },
+  {
+    "timestamp": "2026-05-06 00:57:17",
+    "user": "Alejandro Basterrica3",
+    "role": "executive",
+    "action": "Comando :operations"
+  },
+  {
+    "timestamp": "2026-05-06 00:57:22",
+    "user": "Alejandro Basterrica2",
+    "role": "executive",
+    "action": "Comando :operations"
+  },
+  {
+    "timestamp": "2026-05-06 00:57:38",
+    "user": "Alejandro Basterrica2",
+    "role": "executive",
+    "action": "Comando :disconnect"
+  },
+  {
+    "timestamp": "2026-05-06 00:58:01",
+    "user": "Alejandro Basterrica3",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-05-06 00:58:09",
+    "user": "Bruno Gallardo5",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-06 00:58:18",
+    "user": "Bruno Gallardo5",
+    "role": "client",
+    "action": "Compra: Machamp x3"
+  },
+  {
+    "timestamp": "2026-05-06 00:58:21",
+    "user": "Bruno Gallardo5",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-06 00:58:25",
+    "user": "Bruno Gallardo6",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-06 00:58:40",
+    "user": "Bruno Gallardo5",
+    "role": "client",
+    "action": "Compra: Machamp x1"
+  },
+  {
+    "timestamp": "2026-05-06 00:58:49",
+    "user": "Bruno Gallardo6",
+    "role": "client",
+    "action": "Consulta historial"
+  },
+  {
+    "timestamp": "2026-05-06 00:58:51",
+    "user": "Bruno Gallardo5",
+    "role": "client",
+    "action": "Consulta historial"
+  },
+  {
+    "timestamp": "2026-05-06 00:59:00",
+    "user": "Bruno Gallardo5",
+    "role": "client",
+    "action": "Solicitar devolución"
+  },
+  {
+    "timestamp": "2026-05-06 00:59:20",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Confirmar envío"
+  },
+  {
+    "timestamp": "2026-05-06 00:59:23",
+    "user": "Bruno Gallardo5",
+    "role": "client",
+    "action": "Confirmar envío"
+  },
+  {
+    "timestamp": "2026-05-06 00:59:25",
+    "user": "Bruno Gallardo5",
+    "role": "client",
+    "action": "Confirmar envío"
+  },
+  {
+    "timestamp": "2026-05-06 00:59:32",
+    "user": "Bruno Gallardo7",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:59:44",
+    "user": "Bruno Gallardo6",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:59:49",
+    "user": "Bruno Gallardo5",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:59:49",
+    "user": "Bruno Gallardo4",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:59:50",
+    "user": "Bruno Gallardo3",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-05-06 00:59:58",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-05-06 01:00:03",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Cambio de contraseña"
+  },
+  {
+    "timestamp": "2026-05-06 01:00:07",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-05-06 01:00:37",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 01:00:40",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Cambio de contraseña"
+  },
+  {
+    "timestamp": "2026-05-06 01:00:42",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-05-06 01:00:48",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-05-06 01:00:50",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :details"
+  },
+  {
+    "timestamp": "2026-05-06 01:00:59",
+    "user": "Alejandro Basterrica2",
+    "role": "executive",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-05-06 01:01:57",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 01:02:44",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 01:02:47",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Solicita ejecutivo"
+  },
+  {
+    "timestamp": "2026-05-06 01:08:42",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 01:08:54",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 01:09:07",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 01:09:14",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :status"
+  },
+  {
+    "timestamp": "2026-05-06 01:09:19",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :details"
+  },
+  {
+    "timestamp": "2026-05-06 01:09:22",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-06 01:09:34",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Compra: Pikachu x1"
+  },
+  {
+    "timestamp": "2026-05-06 01:09:38",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-06 01:09:46",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-06 01:10:06",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-06 01:10:15",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Compra: Pikachu x1"
+  },
+  {
+    "timestamp": "2026-05-06 01:10:21",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Consulta historial"
+  },
+  {
+    "timestamp": "2026-05-06 01:10:25",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Consulta historial"
+  },
+  {
+    "timestamp": "2026-05-06 01:10:34",
+    "user": "Bruno Gallardo2",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-05-06 01:10:36",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Desconexión"
+  },
+  {
+    "timestamp": "2026-05-06 01:10:47",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Comando :details"
+  },
+  {
+    "timestamp": "2026-05-06 10:46:06",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 10:46:16",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 10:46:17",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-06 10:46:30",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-06 11:52:36",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 11:53:09",
+    "user": "Alejandro Basterrica",
+    "role": "executive",
+    "action": "Conexión"
+  },
+  {
+    "timestamp": "2026-05-06 11:53:19",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-06 11:53:28",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Compra: Ditto x1"
+  },
+  {
+    "timestamp": "2026-05-06 11:53:33",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Confirmar envío"
+  },
+  {
+    "timestamp": "2026-05-06 11:53:47",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Solicitar devolución: Ditto x1"
+  },
+  {
+    "timestamp": "2026-05-06 11:53:53",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-06 11:53:59",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Compra: Ditto x1"
+  },
+  {
+    "timestamp": "2026-05-06 11:54:02",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Consulta catálogo"
+  },
+  {
+    "timestamp": "2026-05-06 11:54:29",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Confirmar envío"
+  },
+  {
+    "timestamp": "2026-05-06 11:54:45",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Solicitar devolución: Ditto x1"
+  },
+  {
+    "timestamp": "2026-05-06 11:54:47",
+    "user": "Bruno Gallardo",
+    "role": "client",
+    "action": "Consulta catálogo"
+  }
+]

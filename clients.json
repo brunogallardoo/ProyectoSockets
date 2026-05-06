@@ -1,0 +1,481 @@
+[
+  {
+    "name": "Bruno Gallardo",
+    "email": "bruno.gallardo.b@ug.uchile.cl",
+    "password": "1234",
+    "history": [
+      {
+        "date": "2026-05-06 00:50:34",
+        "description": "Inicio de sesión"
+      },
+      {
+        "date": "2026-05-06 00:53:52",
+        "description": "Consulta de catálogo"
+      },
+      {
+        "date": "2026-05-06 01:00:03",
+        "description": "Cambio de contraseña"
+      },
+      {
+        "date": "2026-05-06 01:00:37",
+        "description": "Inicio de sesión"
+      },
+      {
+        "date": "2026-05-06 01:00:40",
+        "description": "Cambio de contraseña"
+      },
+      {
+        "date": "2026-05-06 01:01:57",
+        "description": "Inicio de sesión"
+      },
+      {
+        "date": "2026-05-06 01:08:54",
+        "description": "Inicio de sesión"
+      },
+      {
+        "date": "2026-05-06 01:09:22",
+        "description": "Consulta de catálogo"
+      },
+      {
+        "date": "2026-05-06 01:09:34",
+        "description": "Compra de Pikachu x1"
+      },
+      {
+        "date": "2026-05-06 01:09:38",
+        "description": "Consulta de catálogo"
+      },
+      {
+        "date": "2026-05-06 01:10:15",
+        "description": "Compra de Pikachu x1"
+      },
+      {
+        "date": "2026-05-06 01:10:21",
+        "description": "Consulta de historial de operaciones"
+      },
+      {
+        "date": "2026-05-06 10:46:16",
+        "description": "Inicio de sesión"
+      },
+      {
+        "date": "2026-05-06 10:46:17",
+        "description": "Consulta de catálogo"
+      },
+      {
+        "date": "2026-05-06 10:46:30",
+        "description": "Consulta de catálogo"
+      },
+      {
+        "date": "2026-05-06 11:52:36",
+        "description": "Inicio de sesión"
+      },
+      {
+        "date": "2026-05-06 11:53:19",
+        "description": "Consulta de catálogo"
+      },
+      {
+        "date": "2026-05-06 11:53:28",
+        "description": "Compra de Ditto x1"
+      },
+      {
+        "date": "2026-05-06 11:53:33",
+        "description": "Confirmó envío de Ditto"
+      },
+      {
+        "date": "2026-05-06 11:53:47",
+        "description": "Solicitó devolución de Ditto x1"
+      },
+      {
+        "date": "2026-05-06 11:53:53",
+        "description": "Consulta de catálogo"
+      },
+      {
+        "date": "2026-05-06 11:53:59",
+        "description": "Compra de Ditto x1"
+      },
+      {
+        "date": "2026-05-06 11:54:02",
+        "description": "Consulta de catálogo"
+      },
+      {
+        "date": "2026-05-06 11:54:29",
+        "description": "Confirmó envío de Ditto"
+      },
+      {
+        "date": "2026-05-06 11:54:45",
+        "description": "Solicitó devolución de Ditto x1"
+      },
+      {
+        "date": "2026-05-06 11:54:47",
+        "description": "Consulta de catálogo"
+      }
+    ],
+    "last_action": "Consultó catálogo",
+    "operations": [
+      {
+        "date": "2026-05-06 01:09:34",
+        "type": "Compra",
+        "product": "Pikachu",
+        "quantity": 1,
+        "price": 4.0,
+        "status": "Pagado"
+      },
+      {
+        "date": "2026-05-06 01:10:15",
+        "type": "Compra",
+        "product": "Pikachu",
+        "quantity": 1,
+        "price": 4.0,
+        "status": "Pagado"
+      },
+      {
+        "date": "2026-05-06 11:53:28",
+        "type": "Compra",
+        "product": "Ditto",
+        "quantity": 1,
+        "price": 99,
+        "status": "Devolución tramitada"
+      },
+      {
+        "date": "2026-05-06 11:53:47",
+        "type": "Devolución",
+        "product": "Ditto",
+        "quantity": 1,
+        "status": "Devolución tramitada"
+      },
+      {
+        "date": "2026-05-06 11:53:59",
+        "type": "Compra",
+        "product": "Ditto",
+        "quantity": 1,
+        "price": 99,
+        "status": "Devolución tramitada"
+      },
+      {
+        "date": "2026-05-06 11:54:45",
+        "type": "Devolución",
+        "product": "Ditto",
+        "quantity": 1,
+        "status": "Devolución tramitada"
+      }
+    ]
+  },
+  {
+    "name": "Bruno Gallardo2",
+    "email": "bruno.gallardo.b2@ug.uchile.cl",
+    "password": "1234",
+    "history": [
+      {
+        "date": "2026-05-06 00:50:43",
+        "description": "Inicio de sesión"
+      },
+      {
+        "date": "2026-05-06 00:54:00",
+        "description": "Consulta de historial de operaciones"
+      },
+      {
+        "date": "2026-05-06 00:54:03",
+        "description": "Consulta de catálogo"
+      },
+      {
+        "date": "2026-05-06 00:54:11",
+        "description": "Compra de Machamp x2"
+      },
+      {
+        "date": "2026-05-06 00:54:13",
+        "description": "Consulta de catálogo"
+      },
+      {
+        "date": "2026-05-06 00:54:20",
+        "description": "Consulta de historial de operaciones"
+      },
+      {
+        "date": "2026-05-06 00:54:27",
+        "description": "Confirmó envío de Machamp"
+      },
+      {
+        "date": "2026-05-06 01:02:44",
+        "description": "Inicio de sesión"
+      },
+      {
+        "date": "2026-05-06 01:02:47",
+        "description": "Solicitó atención de ejecutivo"
+      },
+      {
+        "date": "2026-05-06 01:09:07",
+        "description": "Inicio de sesión"
+      },
+      {
+        "date": "2026-05-06 01:09:46",
+        "description": "Consulta de catálogo"
+      },
+      {
+        "date": "2026-05-06 01:10:05",
+        "description": "Consulta de catálogo"
+      },
+      {
+        "date": "2026-05-06 01:10:25",
+        "description": "Consulta de historial de operaciones"
+      }
+    ],
+    "last_action": "Consultó historial",
+    "operations": [
+      {
+        "date": "2026-05-06 00:54:11",
+        "type": "Compra",
+        "product": "Machamp",
+        "quantity": 2,
+        "price": 10,
+        "status": "Envío confirmado"
+      }
+    ]
+  },
+  {
+    "name": "Bruno Gallardo3",
+    "email": "bruno.gallardo.b3@ug.uchile.cl",
+    "password": "1234",
+    "history": [
+      {
+        "date": "2026-05-06 00:50:53",
+        "description": "Inicio de sesión"
+      },
+      {
+        "date": "2026-05-06 00:54:35",
+        "description": "Solicitó atención de ejecutivo"
+      },
+      {
+        "date": "2026-05-06 00:55:40",
+        "description": "Derivado a ejecutivo Alejandro Basterrica2"
+      },
+      {
+        "date": "2026-05-06 00:55:51",
+        "description": "Mensaje de ejecutivo: hola"
+      },
+      {
+        "date": "2026-05-06 00:56:14",
+        "description": "Mensaje a ejecutivo: oye"
+      },
+      {
+        "date": "2026-05-06 00:56:22",
+        "description": "Mensaje a ejecutivo: te vendo una carta Machamp"
+      },
+      {
+        "date": "2026-05-06 00:56:31",
+        "description": "Mensaje a ejecutivo: 10"
+      },
+      {
+        "date": "2026-05-06 00:56:44",
+        "description": "Venta negociada de Machamp por $10.0"
+      },
+      {
+        "date": "2026-05-06 00:57:38",
+        "description": "Fin de atención con ejecutivo"
+      },
+      {
+        "date": "2026-05-06 00:57:46",
+        "description": "Cliente salió del chat con ejecutivo"
+      }
+    ],
+    "last_action": "Salió del chat con ejecutivo",
+    "operations": [
+      {
+        "date": "2026-05-06 00:30:26",
+        "type": "Compra",
+        "product": "Ditto",
+        "quantity": 1,
+        "price": 99,
+        "status": "Pagado"
+      },
+      {
+        "date": "2026-05-06 00:33:09",
+        "type": "Venta a tienda",
+        "product": "lugia",
+        "quantity": 1,
+        "price": 100.0,
+        "status": "Comprado por ejecutivo"
+      },
+      {
+        "date": "2026-05-06 00:56:44",
+        "type": "Venta a tienda",
+        "product": "Machamp",
+        "quantity": 1,
+        "price": 10.0,
+        "status": "Comprado por ejecutivo"
+      }
+    ]
+  },
+  {
+    "name": "Bruno Gallardo4",
+    "email": "bruno.gallardo.b4@ug.uchile.cl",
+    "password": "1234",
+    "history": [
+      {
+        "date": "2026-05-06 00:27:27",
+        "description": "Inicio de sesión"
+      },
+      {
+        "date": "2026-05-06 00:33:59",
+        "description": "Consulta de catálogo"
+      },
+      {
+        "date": "2026-05-06 00:51:04",
+        "description": "Inicio de sesión"
+      },
+      {
+        "date": "2026-05-06 00:54:38",
+        "description": "Solicitó atención de ejecutivo"
+      },
+      {
+        "date": "2026-05-06 00:55:43",
+        "description": "Derivado a ejecutivo Alejandro Basterrica3"
+      },
+      {
+        "date": "2026-05-06 00:55:55",
+        "description": "Mensaje de ejecutivo: Hola"
+      },
+      {
+        "date": "2026-05-06 00:56:07",
+        "description": "Mensaje a ejecutivo: Tengo una duda"
+      },
+      {
+        "date": "2026-05-06 00:56:11",
+        "description": "Mensaje a ejecutivo: mentira"
+      },
+      {
+        "date": "2026-05-06 00:56:12",
+        "description": "Mensaje a ejecutivo: jeje"
+      },
+      {
+        "date": "2026-05-06 00:57:49",
+        "description": "Mensaje a ejecutivo: chao"
+      },
+      {
+        "date": "2026-05-06 00:57:51",
+        "description": "Cliente salió del chat con ejecutivo"
+      }
+    ],
+    "last_action": "Salió del chat con ejecutivo",
+    "operations": []
+  },
+  {
+    "name": "Bruno Gallardo5",
+    "email": "bruno.gallardo.b5@ug.uchile.cl",
+    "password": "1234",
+    "history": [
+      {
+        "date": "2026-05-06 00:27:40",
+        "description": "Inicio de sesión"
+      },
+      {
+        "date": "2026-05-06 00:35:28",
+        "description": "Solicitó atención de ejecutivo"
+      },
+      {
+        "date": "2026-05-06 00:51:16",
+        "description": "Inicio de sesión"
+      },
+      {
+        "date": "2026-05-06 00:58:09",
+        "description": "Consulta de catálogo"
+      },
+      {
+        "date": "2026-05-06 00:58:18",
+        "description": "Compra de Machamp x3"
+      },
+      {
+        "date": "2026-05-06 00:58:21",
+        "description": "Consulta de catálogo"
+      },
+      {
+        "date": "2026-05-06 00:58:40",
+        "description": "Compra de Machamp x1"
+      },
+      {
+        "date": "2026-05-06 00:58:51",
+        "description": "Consulta de historial de operaciones"
+      },
+      {
+        "date": "2026-05-06 00:59:00",
+        "description": "Solicitó devolución"
+      },
+      {
+        "date": "2026-05-06 00:59:23",
+        "description": "Confirmó envío de Machamp"
+      },
+      {
+        "date": "2026-05-06 00:59:25",
+        "description": "Confirmó envío de Machamp"
+      }
+    ],
+    "last_action": "Confirmó envío",
+    "operations": [
+      {
+        "date": "2026-05-06 00:58:18",
+        "type": "Compra",
+        "product": "Machamp",
+        "quantity": 3,
+        "price": 10,
+        "status": "Envío confirmado"
+      },
+      {
+        "date": "2026-05-06 00:58:40",
+        "type": "Compra",
+        "product": "Machamp",
+        "quantity": 1,
+        "price": 10,
+        "status": "Envío confirmado"
+      },
+      {
+        "date": "2026-05-06 00:59:00",
+        "type": "Devolución",
+        "quantity": 1,
+        "status": "Solicitada"
+      }
+    ]
+  },
+  {
+    "name": "Bruno Gallardo6",
+    "email": "bruno.gallardo.b6@ug.uchile.cl",
+    "password": "1234",
+    "history": [
+      {
+        "date": "2026-05-06 00:27:49",
+        "description": "Inicio de sesión"
+      },
+      {
+        "date": "2026-05-06 00:35:30",
+        "description": "Solicitó atención de ejecutivo"
+      },
+      {
+        "date": "2026-05-06 00:51:24",
+        "description": "Inicio de sesión"
+      },
+      {
+        "date": "2026-05-06 00:58:25",
+        "description": "Consulta de catálogo"
+      },
+      {
+        "date": "2026-05-06 00:58:49",
+        "description": "Consulta de historial de operaciones"
+      }
+    ],
+    "last_action": "Consultó historial",
+    "operations": []
+  },
+  {
+    "name": "Bruno Gallardo7",
+    "email": "bruno.gallardo.b7@ug.uchile.cl",
+    "password": "1234",
+    "history": [
+      {
+        "date": "2026-05-06 00:27:59",
+        "description": "Inicio de sesión"
+      },
+      {
+        "date": "2026-05-06 00:51:41",
+        "description": "Inicio de sesión"
+      }
+    ],
+    "last_action": "Inicio de sesión",
+    "operations": []
+  }
+]

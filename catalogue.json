@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Machamp",
+    "price": 10,
+    "stock": 0
+  },
+  {
+    "name": "Ditto",
+    "price": 99,
+    "stock": 4
+  },
+  {
+    "name": "Torchic",
+    "price": 7,
+    "stock": 20
+  },
+  {
+    "name": "Giratina",
+    "price": 1,
+    "stock": 25
+  },
+  {
+    "name": "Pikachu",
+    "price": 4.0,
+    "stock": 0
+  }
+]

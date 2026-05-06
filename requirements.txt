@@ -1,0 +1,15 @@
+Requisitos de librerías utilizadas en el proyecto:
+
+Este proyecto utiliza las siguientes librerías externas (no se mencionan las que ya vienen incluidas en Python, como socket, threading, etc.):
+
+- pyotp: para la implementación de autenticación de doble factor (2FA)
+- qrcode: para la generación de códigos QR para configurar el 2FA
+- pillow: dependencia utilizada por qrcode para la generación de imágenes
+
+Para instalar todas las dependencias, en teoría se puede ejecutar:
+
+"pip install -r requirements.txt"
+
+Pero es mejor hacer el pip install de cada una por separado para evitar problemas de instalación.
+
+Además, al abrir la carpeta en Visual Studio Code, a la hora de usar los terminales se debe escribir venv\Scripts\activate, para que se active el entorno virtual y se puedan usar las librerías instaladas. De lo contrario, al ejecutar el código, no se encontrarán las librerías y se generarán errores de importación.
